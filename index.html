@@ -169,15 +169,15 @@
       <p>When you use any of the four modes, the app captures images using your device camera. These images are handled as follows:</p>
       <ul>
         <li><strong>Color mode:</strong> All processing happens entirely on your device. No image data leaves your phone under any circumstances.</li>
-        <li><strong>Reveal mode:</strong> Images are sent to our Cloudflare proxy server, which forwards them to a Hugging Face processing server for color contrast enhancement. The processed image is returned to your device. Images are not stored on any server after processing is complete.</li>
-        <li><strong>Charts mode:</strong> Images are sent to our Cloudflare proxy server, which forwards them to a Hugging Face processing server for graph and chart color analysis. The processed image is returned to your device. Images are not stored on any server after processing is complete.</li>
-        <li><strong>Scan mode:</strong> Images are sent to our Cloudflare proxy server, which forwards them to DeepInfra's AI inference API (running the Gemma model by Google) for visual scene description. A text description is returned to your device. Images are not stored on any server after processing is complete.</li>
+        <li><strong>Reveal mode:</strong> Images are sent to our secure proxy server, which forwards them to a third-party image processing service for color contrast enhancement. The processed image is returned to your device. Images are not stored after processing is complete.</li>
+        <li><strong>Charts mode:</strong> Images are sent to our secure proxy server, which forwards them to a third-party image processing service for graph and chart color analysis. The processed image is returned to your device. Images are not stored after processing is complete.</li>
+        <li><strong>Scan mode:</strong> Images are sent to our secure proxy server, which forwards them to a third-party AI inference service for visual scene description. A text description is returned to your device. Images are not stored after processing is complete.</li>
       </ul>
     </div>
 
     <div class="card">
       <div class="card-title">IP Address</div>
-      <p>When your device communicates with our Cloudflare proxy server, your IP address is visible to Cloudflare as part of normal internet traffic. We use IP addresses solely for rate limiting — to prevent abuse of the service. IP addresses are not logged, stored, or linked to any user identity by us. Cloudflare may retain network-level logs according to their own privacy policy.</p>
+      <p>When your device communicates with our proxy server, your IP address is visible as part of normal internet traffic. We use IP addresses solely for rate limiting — to prevent abuse of the service. IP addresses are not logged, stored, or linked to any user identity by us.</p>
     </div>
 
     <div class="card">
@@ -207,21 +207,26 @@
     </ul>
 
     <h2>4. Third-Party Services</h2>
-    <p>Spectrum relies on the following third-party services to function. Each service operates under its own privacy policy, which we encourage you to review.</p>
+    <p>Spectrum relies on the following third-party services to function. Each service operates under its own privacy policy, which we encourage you to review. We may update this list as the app evolves — for example, if we change infrastructure providers. Any such changes will be reflected here with an updated date at the top of this policy.</p>
 
     <div class="card">
-      <div class="card-title">Cloudflare (Proxy & OTA Updates)</div>
-      <p>All network requests from the app pass through a Cloudflare Worker that acts as a secure proxy. Cloudflare also hosts our over-the-air app update infrastructure. Cloudflare may process request metadata such as IP addresses and timestamps according to their privacy policy at <a href="https://www.cloudflare.com/privacypolicy/" target="_blank">cloudflare.com/privacypolicy</a>.</p>
+      <div class="card-title">Expo / EAS Updates (Over-the-Air Updates)</div>
+      <p>The app currently uses Expo's EAS Update service to deliver over-the-air JavaScript updates to your device. When the app launches, it contacts Expo's update servers to check for a newer version. This request includes metadata such as your app version, runtime version, platform (Android), and update channel. No camera images, personal information, or usage data is included in these requests. We are in the process of migrating to a self-hosted update infrastructure, after which Expo's update servers will no longer be contacted. Expo's privacy policy is available at <a href="https://expo.dev/privacy" target="_blank">expo.dev/privacy</a>.</p>
     </div>
 
     <div class="card">
-      <div class="card-title">DeepInfra (AI Inference — Scan Mode Only)</div>
-      <p>Images captured in Scan mode are forwarded to DeepInfra's API for AI-based visual scene description using the Gemma model. DeepInfra processes images transiently for inference and does not store them. Their privacy policy is available at <a href="https://deepinfra.com/privacy" target="_blank">deepinfra.com/privacy</a>.</p>
+      <div class="card-title">Secure Proxy & Update Infrastructure</div>
+      <p>All network requests from the app pass through our secure proxy server before reaching any processing service. This proxy handles authentication and rate limiting. We also operate a self-hosted over-the-air update infrastructure for delivering app updates to your device. Neither of these systems store your images or personal data.</p>
     </div>
 
     <div class="card">
-      <div class="card-title">Hugging Face (Image Processing — Reveal & Charts Modes)</div>
-      <p>Images captured in Reveal and Charts modes are forwarded to a processing server hosted on Hugging Face Spaces for color contrast and graph analysis. Images are processed transiently and are not stored. Hugging Face's privacy policy is available at <a href="https://huggingface.co/privacy" target="_blank">huggingface.co/privacy</a>.</p>
+      <div class="card-title">Third-Party AI Inference Service (Scan Mode Only)</div>
+      <p>Images captured in Scan mode are forwarded to a third-party AI inference service for visual scene description. The service processes images transiently and does not store them. A text description is returned to your device and no image data is retained after processing is complete.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Third-Party Image Processing Service (Reveal &amp; Charts Modes)</div>
+      <p>Images captured in Reveal and Charts modes are forwarded to a third-party image processing service for color contrast enhancement and graph analysis respectively. Images are processed transiently and are not stored. The processed image is returned to your device and no image data is retained after processing is complete.</p>
     </div>
 
     <div class="card">
@@ -251,7 +256,35 @@
     <h2>9. Changes to This Policy</h2>
     <p>We may update this Privacy Policy from time to time as the app evolves. When we do, we will update the "Last updated" date at the top of this page. Continued use of the app after changes are posted constitutes your acceptance of the updated policy. We encourage you to review this page periodically.</p>
 
-    <h2>10. Contact</h2>
+    <h2>10. GDPR — Information for European Users</h2>
+    <p>If you are located in the European Economic Area (EEA), the United Kingdom, or Switzerland, the following additional information applies to you under the General Data Protection Regulation (GDPR) and equivalent local laws.</p>
+
+    <div class="card">
+      <div class="card-title">Lawful Basis for Processing</div>
+      <p>We process data on the following lawful bases: <strong>Legitimate interests</strong> — processing is necessary to provide the core functionality of the app that you explicitly chose to use (for example, forwarding an image to an AI service when you press the shutter in Scan mode). <strong>Consent</strong> — by granting camera and photo library permissions, you consent to the processing described in this policy. You may withdraw consent at any time by revoking permissions in your device settings or uninstalling the app.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Your Rights Under GDPR</div>
+      <p>As an EEA resident you have the right to access, correct, erase, restrict, and port your personal data, as well as the right to object to processing. Because Spectrum does not collect or store any personally identifiable information, there is no personal data held by us to action these rights against. If you have concerns about data processed by third-party services such as Google Firebase, you may exercise your rights directly with those services through their respective privacy policies. For any questions, contact us at <a href="mailto:averycoolcomputerscienceguy@gmail.com">averycoolcomputerscienceguy@gmail.com</a>.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">International Data Transfers</div>
+      <p>Some of the third-party services we use may be based outside the EEA, including in the United States. When your data is processed by these services, it may be transferred to and processed in countries that do not have the same data protection laws as your country. We only use third-party services that provide appropriate safeguards for such transfers, such as Standard Contractual Clauses or equivalent mechanisms. You can review the transfer safeguards in the privacy policies of the respective third-party services listed in Section 4.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Data Minimisation</div>
+      <p>We only process data that is strictly necessary to provide the feature you are actively using. Images are never stored beyond the duration of a single request. No data is collected passively in the background. This is consistent with the GDPR principle of data minimisation.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Right to Lodge a Complaint</div>
+      <p>If you believe your data protection rights have been violated, you have the right to lodge a complaint with your local data protection authority. A list of EEA supervisory authorities is available at <a href="https://edpb.europa.eu/about-edpb/about-edpb/members_en" target="_blank">edpb.europa.eu</a>.</p>
+    </div>
+
+    <h2>11. Contact</h2>
     <p>If you have any questions or concerns about this Privacy Policy or how Spectrum handles data, please reach out at:</p>
     <p><a href="mailto:averycoolcomputerscienceguy@gmail.com">averycoolcomputerscienceguy@gmail.com</a></p>
 
