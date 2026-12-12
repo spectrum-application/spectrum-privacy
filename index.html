@@ -73,24 +73,46 @@
       margin-bottom: 8px;
     }
 
-    .card {
-      background: #141414;
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 16px;
-      padding: 20px 24px;
+    table {
+      width: 100%;
+      border-collapse: collapse;
       margin-bottom: 16px;
     }
 
-    .card-title {
-      font-size: 15px;
+    th {
+      text-align: left;
+      font-size: 12px;
       font-weight: 600;
-      color: #ffffff;
-      margin-bottom: 8px;
+      color: rgba(255,255,255,0.3);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 10px 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
     }
 
-    .card p {
-      margin-bottom: 0;
+    td {
       font-size: 14px;
+      color: rgba(255,255,255,0.55);
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      vertical-align: top;
+    }
+
+    td a {
+      color: #6b9fff;
+      text-decoration: none;
+    }
+
+    td a:hover { text-decoration: underline; }
+
+    tr:last-child td { border-bottom: none; }
+
+    .table-wrap {
+      background: #141414;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 16px;
     }
 
     .warning-card {
@@ -102,6 +124,8 @@
     }
 
     .warning-card .card-title {
+      font-size: 15px;
+      font-weight: 600;
       color: #f5c842;
       margin-bottom: 8px;
     }
@@ -118,14 +142,8 @@
       margin: 40px 0;
     }
 
-    a {
-      color: #6b9fff;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
+    a { color: #6b9fff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
 
     .footer {
       margin-top: 64px;
@@ -140,110 +158,104 @@
 
     <div class="badge">Legal</div>
     <h1>Privacy Policy</h1>
-    <p class="subtitle">Spectrum &nbsp;·&nbsp; Effective date: June 2025 &nbsp;·&nbsp; Last updated: July 2025</p>
+    <p class="subtitle">Spectrum &nbsp;·&nbsp; Effective date: June 2025 &nbsp;·&nbsp; Last updated: June 2025</p>
 
     <p>This Privacy Policy explains how Spectrum ("the app", "we", "our") handles your information. By using the app, you agree to the practices described here.</p>
 
     <div class="warning-card">
-      <div class="card-title">⚠ Important Disclaimer</div>
-      <p>Spectrum is an assistive tool for people with Color Vision Deficiency. It is not a medical device, not a diagnostic tool, and not a substitute for professional medical advice. Results may not be 100% accurate and must not be relied upon in safety-critical situations including but not limited to traffic signals, medication labels, or electrical wiring. Always use additional means of verification in such situations.</p>
+      <div class="card-title">⚠ Disclaimer</div>
+      <p>Spectrum is an assistive tool for people with Color Vision Deficiency. It is not a medical device and results may not be 100% accurate. Do not rely on it in safety-critical situations such as identifying traffic signals, medication, or electrical wiring.</p>
     </div>
 
     <h2>1. Who We Are</h2>
-    <p>Spectrum is an independently developed Android application. It is operated by an individual developer. For privacy-related questions, contact us at <a href="mailto:averycoolcomputerscienceguy@gmail.com">averycoolcomputerscienceguy@gmail.com</a>.</p>
+    <p>Spectrum is an independently developed Android application operated by an individual developer. Contact: <a href="mailto:averycoolcomputerscienceguy@gmail.com">averycoolcomputerscienceguy@gmail.com</a>.</p>
 
     <h2>2. Data We Collect</h2>
-
-    <div class="card">
-      <div class="card-title">Camera Images & Photos</div>
-      <p>Some features require capturing or selecting an image. When used, images may be transmitted to our servers for processing. Images are not stored after processing is complete and are never linked to your identity.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Crash Reports</div>
-      <p>The app automatically collects crash reports via Google Firebase Crashlytics when an unexpected error occurs. This includes device model, Android version, app version, and a crash stack trace. It does not include images, location, or any personally identifiable information.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">App Settings</div>
-      <p>Your preferences are stored locally on your device and never transmitted to us.</p>
-    </div>
+    <ul>
+      <li><strong>Camera images & photos</strong> — some features transmit images to our servers for processing. Images are not stored after processing and are never linked to your identity.</li>
+      <li><strong>Crash reports</strong> — collected automatically via Google Firebase Crashlytics when an error occurs. Includes device model, OS version, app version, and crash trace. No images or personal data included.</li>
+      <li><strong>App settings</strong> — stored locally on your device only. Never transmitted to us.</li>
+    </ul>
 
     <h2>3. Data We Do Not Collect</h2>
     <ul>
-      <li>We do not collect your name, email, phone number, or any account information. There are no user accounts.</li>
-      <li>We do not collect location or GPS data.</li>
-      <li>We do not store images on any server after processing is complete.</li>
-      <li>We do not use advertising SDKs or display targeted ads.</li>
-      <li>We do not sell, rent, or share data with third parties for marketing purposes.</li>
-      <li>We do not build user profiles or link any data to individual identities.</li>
+      <li>No name, email, phone number, or account information. There are no user accounts.</li>
+      <li>No location or GPS data.</li>
+      <li>No images stored on any server after processing.</li>
+      <li>No advertising SDKs or targeted ads.</li>
+      <li>No selling, renting, or sharing of data for marketing purposes.</li>
+      <li>No user profiles or identity linking.</li>
     </ul>
 
     <h2>4. Third-Party Services</h2>
-    <p>Spectrum uses the following third-party services. We may update this list as the app evolves — any changes will be reflected here with an updated date at the top of this policy.</p>
+    <p>Spectrum uses the following third-party services. Each is subject to its own privacy policy. We may update this list as the app evolves.</p>
 
-    <div class="card">
-      <div class="card-title">Cloudflare Workers (Proxy & OTA Updates)</div>
-      <p>All requests from the app pass through a Cloudflare Worker proxy hosted at spectrum-app.workers.dev. This proxy handles request routing, rate limiting, and security. It also serves over-the-air app updates. Cloudflare may process technical request metadata such as IP address for security and performance purposes. Cloudflare's privacy policy: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank">cloudflare.com/privacypolicy</a>.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">DeepInfra (AI Image Analysis)</div>
-      <p>When you use the Scan mode, your image is sent to DeepInfra's API to generate a visual description using the Gemma AI model. The image is transmitted securely via our Cloudflare proxy. DeepInfra processes the image solely to return a text response and does not store images. DeepInfra's privacy policy: <a href="https://deepinfra.com/privacy" target="_blank">deepinfra.com/privacy</a>.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Hugging Face Spaces (Image Processing)</div>
-      <p>When you use Reveal mode or Charts mode, your image is sent to a processing backend hosted on Hugging Face Spaces. This backend applies color vision deficiency filters (Reveal) or pattern overlays (Charts) to the image. Images are processed transiently and are not stored. Hugging Face's privacy policy: <a href="https://huggingface.co/privacy" target="_blank">huggingface.co/privacy</a>.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Google Firebase (Analytics, Crashlytics & Remote Config)</div>
-      <p>Firebase Crashlytics collects automatic crash reports as described in Section 2. Firebase Analytics collects anonymized usage events such as which modes are used and how long the app is open — no images or personal data are included. Firebase Remote Config is used to manage feature availability remotely. Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Google Text-to-Speech API</div>
-      <p>When audio feedback is enabled, text strings (color names in Color mode, or AI-generated scene descriptions in Scan mode) may be sent to Google's Text-to-Speech API to generate spoken audio. No images or personal data are included. Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Purpose</th>
+            <th>Privacy Policy</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Expo / EAS</td>
+            <td>Over-the-air app updates</td>
+            <td><a href="https://expo.dev/privacy" target="_blank">expo.dev/privacy</a></td>
+          </tr>
+          <tr>
+            <td>Cloudflare</td>
+            <td>Infrastructure & networking</td>
+            <td><a href="https://www.cloudflare.com/privacypolicy/" target="_blank">cloudflare.com/privacypolicy</a></td>
+          </tr>
+          <tr>
+            <td>DeepInfra</td>
+            <td>AI inference</td>
+            <td><a href="https://deepinfra.com/privacy" target="_blank">deepinfra.com/privacy</a></td>
+          </tr>
+          <tr>
+            <td>Hugging Face</td>
+            <td>Image processing</td>
+            <td><a href="https://huggingface.co/privacy" target="_blank">huggingface.co/privacy</a></td>
+          </tr>
+          <tr>
+            <td>Google Firebase</td>
+            <td>Crash reporting & remote config</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+          </tr>
+          <tr>
+            <td>Google Text-to-Speech</td>
+            <td>Audio feedback</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+          </tr>
+        </tbody>
+      </table>
     </div>
 
     <h2>5. Data Retention</h2>
-    <p>We do not maintain a database of user data. Images are processed transiently and discarded immediately after a response is returned to your device. Crash reports are retained by Google according to their standard retention policies. Local app settings persist on your device until you uninstall the app or clear its data.</p>
+    <p>We hold no database of user data. Images are discarded immediately after processing. Crash reports are retained by Google per their policies. Local settings persist until you uninstall the app.</p>
 
     <h2>6. Data Security</h2>
-    <p>All communication between the app and our servers is encrypted in transit using HTTPS. Our servers require authenticated requests, preventing unauthorized access. Because we do not store images or personal data, the risk of a data breach affecting users is significantly limited.</p>
+    <p>All communication between the app and our servers uses HTTPS. Our servers require authenticated requests. We do not store images or personal data, which significantly limits breach risk.</p>
 
     <h2>7. Children's Privacy</h2>
-    <p>Spectrum is not directed at children under 13. We do not knowingly collect information from children. If you believe a child has used the app in a way that resulted in unintended data collection, contact us at <a href="mailto:averycoolcomputerscienceguy@gmail.com">averycoolcomputerscienceguy@gmail.com</a>.</p>
+    <p>Spectrum is not directed at children under 13. We do not knowingly collect information from children. Contact us at <a href="mailto:averycoolcomputerscienceguy@gmail.com">averycoolcomputerscienceguy@gmail.com</a> if you believe this has occurred.</p>
 
     <h2>8. GDPR — European Users</h2>
-    <p>If you are located in the European Economic Area (EEA), United Kingdom, or Switzerland, the following applies.</p>
-
-    <div class="card">
-      <div class="card-title">Lawful Basis for Processing</div>
-      <p>We process data on the basis of legitimate interests — processing is necessary to provide the functionality you explicitly chose to use. By granting camera and photo library permissions, you consent to the processing described in this policy. You may withdraw consent at any time by revoking permissions in your device settings or uninstalling the app.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Your Rights</div>
-      <p>You have the right to access, correct, erase, restrict, and port your personal data, and to object to processing. Because we do not collect or store personally identifiable information, there is no personal data held by us to action these rights against. For data held by third-party services such as Google, exercise your rights directly through their privacy policies.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">International Data Transfers</div>
-      <p>Some services we use may be based outside the EEA, including in the United States. We only use services that provide appropriate safeguards for such transfers, such as Standard Contractual Clauses or equivalent mechanisms.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Right to Lodge a Complaint</div>
-      <p>You have the right to lodge a complaint with your local data protection authority. A list of EEA supervisory authorities is available at <a href="https://edpb.europa.eu/about-edpb/about-edpb/members_en" target="_blank">edpb.europa.eu</a>.</p>
-    </div>
+    <p>If you are in the EEA, United Kingdom, or Switzerland:</p>
+    <ul>
+      <li><strong>Lawful basis</strong> — legitimate interests and consent via granting permissions. Withdraw consent anytime by revoking permissions or uninstalling.</li>
+      <li><strong>Your rights</strong> — access, correction, erasure, restriction, portability, and objection. Since we store no personal data, there is nothing held by us to action. For third-party data, contact those services directly.</li>
+      <li><strong>International transfers</strong> — some services may be US-based. We only use services with appropriate transfer safeguards such as Standard Contractual Clauses.</li>
+      <li><strong>Complaints</strong> — you may lodge a complaint with your local data protection authority. See <a href="https://edpb.europa.eu/about-edpb/about-edpb/members_en" target="_blank">edpb.europa.eu</a> for a list.</li>
+    </ul>
 
     <h2>9. Changes to This Policy</h2>
-    <p>We may update this policy from time to time. Changes will be reflected with an updated date at the top of this page. Continued use of the app after changes are posted constitutes acceptance of the updated policy.</p>
+    <p>We may update this policy at any time. Changes are reflected with an updated date at the top of this page. Continued use of the app constitutes acceptance.</p>
 
     <h2>10. Contact</h2>
-    <p>For any questions or concerns about this Privacy Policy, contact us at:</p>
     <p><a href="mailto:averycoolcomputerscienceguy@gmail.com">averycoolcomputerscienceguy@gmail.com</a></p>
 
     <hr class="divider" />
