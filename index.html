@@ -140,7 +140,7 @@
 
     <div class="badge">Legal</div>
     <h1>Privacy Policy</h1>
-    <p class="subtitle">Spectrum &nbsp;·&nbsp; Effective date: June 2025 &nbsp;·&nbsp; Last updated: June 2025</p>
+    <p class="subtitle">Spectrum &nbsp;·&nbsp; Effective date: June 2025 &nbsp;·&nbsp; Last updated: July 2025</p>
 
     <p>This Privacy Policy explains how Spectrum ("the app", "we", "our") handles your information. By using the app, you agree to the practices described here.</p>
 
@@ -183,18 +183,28 @@
     <p>Spectrum uses the following third-party services. We may update this list as the app evolves — any changes will be reflected here with an updated date at the top of this policy.</p>
 
     <div class="card">
-      <div class="card-title">Expo (Over-the-Air Updates)</div>
-      <p>The app currently uses Expo's EAS Update service to deliver app updates. On launch, the app contacts Expo's servers with non-personal metadata including app version, runtime version, and platform. No images or personal data are included. We are in the process of migrating to a self-hosted update infrastructure, after which Expo's servers will no longer be contacted. Expo's privacy policy: <a href="https://expo.dev/privacy" target="_blank">expo.dev/privacy</a>.</p>
+      <div class="card-title">Cloudflare Workers (Proxy & OTA Updates)</div>
+      <p>All requests from the app pass through a Cloudflare Worker proxy hosted at spectrum-app.workers.dev. This proxy handles request routing, rate limiting, and security. It also serves over-the-air app updates. Cloudflare may process technical request metadata such as IP address for security and performance purposes. Cloudflare's privacy policy: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank">cloudflare.com/privacypolicy</a>.</p>
     </div>
 
     <div class="card">
-      <div class="card-title">Google Firebase Crashlytics</div>
-      <p>Used for automatic crash reporting as described in Section 2. Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
+      <div class="card-title">DeepInfra (AI Image Analysis)</div>
+      <p>When you use the Scan mode, your image is sent to DeepInfra's API to generate a visual description using the Gemma AI model. The image is transmitted securely via our Cloudflare proxy. DeepInfra processes the image solely to return a text response and does not store images. DeepInfra's privacy policy: <a href="https://deepinfra.com/privacy" target="_blank">deepinfra.com/privacy</a>.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Hugging Face Spaces (Image Processing)</div>
+      <p>When you use Reveal mode or Charts mode, your image is sent to a processing backend hosted on Hugging Face Spaces. This backend applies color vision deficiency filters (Reveal) or pattern overlays (Charts) to the image. Images are processed transiently and are not stored. Hugging Face's privacy policy: <a href="https://huggingface.co/privacy" target="_blank">huggingface.co/privacy</a>.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Google Firebase (Analytics, Crashlytics & Remote Config)</div>
+      <p>Firebase Crashlytics collects automatic crash reports as described in Section 2. Firebase Analytics collects anonymized usage events such as which modes are used and how long the app is open — no images or personal data are included. Firebase Remote Config is used to manage feature availability remotely. Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
     </div>
 
     <div class="card">
       <div class="card-title">Google Text-to-Speech API</div>
-      <p>When audio feedback is enabled, short text strings (color names) may be sent to Google's Text-to-Speech API to generate spoken audio. No images or personal data are included. Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
+      <p>When audio feedback is enabled, text strings (color names in Color mode, or AI-generated scene descriptions in Scan mode) may be sent to Google's Text-to-Speech API to generate spoken audio. No images or personal data are included. Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
     </div>
 
     <h2>5. Data Retention</h2>
